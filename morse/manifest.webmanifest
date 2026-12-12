@@ -1,0 +1,31 @@
+{
+  "name": "모스부호 익히기 원래 어려워",
+  "short_name": "모스부호",
+  "lang": "ko",
+  "description": "하루 3분, 세 글자씩. 노래로 외우는 모스부호 게임. 가입 없음.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f141d",
+  "theme_color": "#0f141d",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
